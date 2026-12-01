@@ -73,3 +73,7 @@ To run: open the folder `Embeddings_and_vectors` and run `python faiss_search.py
 ## Week 2 Day 5: Keyword vs Semantic vs Hybrid search
 - What it does: Compares keyword search (BM25), semantic search (embeddings) and hybrid search (BM25 + embeddings merged with Reciprocal Rank Fusion) on the same questions.
 - Tech: Python, rank_bm25, sentence-transformers (all-MiniLM-L6-v2), NumPy, RRF.
+
+## Week 2 Day 6 project: Semantic Notes Search (CLI)
+- What it does: A command line app that stores my notes in ChromaDB and returns the top 3 matching chunks, with the source file, for any question.
+- Tech: Python, ChromaDB, sentence-transformers (all-MiniLM-L6-v2), cosine distance, metadata (source, chunk_id).
